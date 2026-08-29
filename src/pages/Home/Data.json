@@ -1,0 +1,228 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "mainImage": "/assets/myProjects/webStore/webStore.webp",
+      "title": "webStore",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "React",
+          "icon": "/assets/skills/react.png"
+        },
+        {
+          "name": "Vite",
+          "icon": "/assets/skills/Vitejs-logo.svg"
+        }
+      ],
+      "description": "Sitio web con catalogo de venta de Components y Layers",
+      "links": {
+        "website": "https://storefigma.netlify.app/",
+        "github": "https://github.com/jaimechico07/WebStore"
+      }
+    },
+    {
+      "id": 2,
+      "mainImage": "/assets/myProjects/coffeStore/desktop.webp",
+      "title": "Cafe Klang",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "React",
+          "icon": "/assets/skills/react.png"
+        },
+        {
+          "name": "Vite",
+          "icon": "/assets/skills/Vitejs-logo.svg"
+        }
+      ],
+      "description": "Sitio web de cafetería. Se incluyen menú, testimonios y contacto.",
+      "links": {
+        "website": "https://coffeewebstore.netlify.app/",
+        "github": "https://github.com/jaimechico07/webCoffee"
+      }
+    },
+    {
+      "id": 3,
+      "mainImage": "/assets/myProjects/webPhotography/desktop.webp",
+      "title": "Photography",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "React",
+          "icon": "/assets/skills/react.png"
+        },
+        {
+          "name": "Vite",
+          "icon": "/assets/skills/Vitejs-logo.svg"
+        }
+      ],
+      "description": "Sitio web con catalogo de venta de Components y Layers",
+      "links": {
+        "website": "https://zphotography.netlify.app/",
+        "github": "https://github.com/jaimechico07/webPhotography"
+      }
+    },
+    {
+      "id": 4,
+      "mainImage": "/assets/myProjects/rosaVergara/desktop.webp",
+      "title": "Rosa Vergara",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "SaSS",
+          "icon": "/assets/skills/sass.png"
+        },
+        {
+          "name": "JS",
+          "icon": "/assets/skills/javascript.png"
+        },
+        {
+          "name": "PHP",
+          "icon": "/assets/skills/php.png"
+        }
+      ],
+      "description": "Sitio web Make Up Artist con servicio y escuela de Maquillaje",
+      "links": {
+        "website": "https://rosa-vergara.zeabur.app/",
+        "github": "https://github.com/jaimechico07/RosaVergaraWeb"
+      }
+    },
+    {
+      "id": 5,
+      "mainImage": "/assets/myProjects/pokedex/desktop.webp",
+      "title": "Pokedex",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "React",
+          "icon": "/assets/skills/react.png"
+        },
+        {
+          "name": "Vite",
+          "icon": "/assets/skills/Vitejs-logo.svg"
+        }
+      ],
+      "description": "Sitio Web donde se brinda información sobre Pokémones. ",
+      "links": {
+        "website": "https://jr-pokedex.netlify.app/",
+        "github": "https://github.com/jaimechico07/pokedex"
+      }
+    },
+    {
+      "id": 6,
+      "mainImage": "/assets/myProjects/myKitchen/desktop.webp",
+      "title": "MyKitchen",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "/assets/skills/typescript.png"
+        },
+        {
+          "name": "Angular",
+          "icon": "/assets/skills/angular.png"
+        }
+      ],
+      "description": "Sitio Web de aprendizaje de cocina con spotify Api, themealdb Api y firebase(auth)",
+      "links": {
+        "website": "https://cookinglearn.netlify.app/",
+        "github": "https://github.com/jaimechico07/project-w2"
+      }
+    },
+    {
+      "id": 7,
+      "mainImage": "/assets/myProjects/yokaifilm/desktop.webp",
+      "title": "Yokaifilm",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "/assets/skills/typescript.png"
+        },
+        {
+          "name": "Angular",
+          "icon": "/assets/skills/angular.png"
+        },
+        {
+          "name": "Auth0",
+          "icon": "/assets/skills/auth0.svg"
+        }
+      ],
+      "description": "Sitio Web de peliculas con el servio de Auth0 para el login y Tmdb Api para las peliculas",
+      "links": {
+        "website": "https://yokaifilm.netlify.app",
+        "github": "https://github.com/jaimechico07/moviesWeb"
+      }
+    },
+    {
+      "id": 8,
+      "mainImage": "/assets/myProjects/vitaflow/desktop.webp",
+      "title": "VitaFlow",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "React",
+          "icon": "/assets/skills/react.png"
+        },
+        {
+          "name": "Vite",
+          "icon": "/assets/skills/Vitejs-logo.svg"
+        },
+        {
+          "name": "Firebase",
+          "icon": "/assets/skills/firebase.png"
+        }
+      ],
+      "description": "Sitio Web donde se brinda Gestión de prestamos o hábitos con firebase(Auth). ",
+      "links": {
+        "website": "https://vitaflowdev.netlify.app/",
+        "github": "https://github.com/jaimechico07/VitaFlow"
+      }
+    },
+    {
+      "id": 9,
+      "mainImage": "/assets/myProjects/rosaVergara/desktop.webp",
+      "title": "Rosa Vergara",
+      "skills": [
+        {
+          "name": "TailwindCss",
+          "icon": "/assets/skills/tailwind.png"
+        },
+        {
+          "name": "enProgreso",
+          "icon": "/assets/skills/angular.png"
+        }
+      ],
+      "description": "Sitio Web Maquillaje para Moda y Publicidad. ",
+      "links": {
+        "website": "https://rosavergaradev.netlify.app/",
+        "github": "https://github.com/jaimechico07/RosaVergaraAngular"
+      }
+    }
+  ]
+}
